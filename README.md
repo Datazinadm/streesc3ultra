@@ -187,7 +187,7 @@ Foi construída para testar **resiliência de infraestrutura própria** ou sob a
 | 18 | 📎 **HTTP MULTIPART** | Upload multipart | Formulário de upload |
 | 19 | 🍪 **HTTP COOKIE** | Cookies aleatórios por request | Sessão fake |
 | 20 | 🔌 **HTTP WS UPGRADE** | WebSocket handshake flood | Servidor com WS |
-
+| DEV| FEITO POR @EXUMIRIN BY: GHOSTC3
 </div>
 
 ---
