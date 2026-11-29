@@ -23,7 +23,7 @@ inline void print_banner() {
     printf("║        [ TLS · CF Bypass · Amplificação · HTTP/2 · Evasão ]               ║\n");
     printf("║                                                                          ║\n");
     printf("\033[1;35m");
-    printf("║                         ── by [G] ──                                     ║\n");
+    printf("║                         ── by [GHOSTC3] ──                                     ║\n");
     printf("\033[1;31m");
     printf("╚══════════════════════════════════════════════════════════════════════════╝\n");
     printf("\033[0m\n");
